@@ -60,21 +60,21 @@ def Space_Adventure():
         print(f"You orbit around {random_planet} and encounter a meteor shower! Game Over.")
         Space_Adventure()
                   
-    while True:
-        print("---STORY MENU---")
-        print("1. Play Adam and Yeva")
-        print("2. Play Space Adventure")
-        print("3. Exit")
-        choice = input("Choose a story to play (1-3): ")
-        if choice == "1":
-            Adam_And_Yeva()
-        elif choice == "2":
-            Space_Adventure()
-        elif choice == "3":
-            print("Thanks for playing!")
-            break
-        else:
-            print("Invalid choice. Please try again.")
+while True:
+    print("---STORY MENU---")
+    print("1. Play Adam and Yeva")
+    print("2. Play Space Adventure")
+    print("3. Exit")
+    choice = input("Choose a story to play (1-3): ")
+    if choice == "1":
+        Adam_And_Yeva()
+    elif choice == "2":
+        Space_Adventure()
+    elif choice == "3":
+        print("Thanks for playing!")
+        break
+    else:
+        print("Invalid choice. Please try again.")
 
             
 
